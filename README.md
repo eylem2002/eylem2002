@@ -1,5 +1,7 @@
-### hey, i’m alaa 🐈‍⬛
+### alaa · software engineer from jordan 🇯🇴
 
-i started out designing apps in figma, then learned flutter so i could build them myself. lately i’ve been getting into cloud and devops.
+for my graduation project, i built [تراثي](https://github.com/eylem2002/Turathi), a flutter app for exploring lesser-known places in jordan.
 
-if you’re here to look around, start with [andary](https://github.com/eylem2002/andary). it’s a little town where your coding agents go to work.
+at work, i built a CI/CD pipeline. one thing i changed was how it handles database migrations. if that’s all we’re shipping, we reuse the previous frontend and backend builds.
+
+i also play the piano 🎹
